@@ -1,0 +1,32 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --black: #0a0a0a;
+  --dark: #111;
+  --darker: #0d0d0d;
+  --red: #e63946;
+  --red-dark: #c1121f;
+  --cream: #f1faee;
+  --gold: #e9c46a;
+  --gray: #6b7280;
+  --gray-light: #9ca3af;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--black);
+  color: var(--cream);
+  font-family: 'Space Grotesk', sans-serif;
+  overflow-x: hidden;
+}
+
+@media (min-width: 769px) {
+  * { cursor: none; }
+}
